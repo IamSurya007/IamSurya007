@@ -2,9 +2,9 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:060607,100:2a2105&section=header&text=Surya%20Pillutla&fontColor=f2c230&fontSize=56&fontAlignY=38&desc=Full-stack%20engineer%20%C2%B7%20mobile%2C%20web%20%26%20cloud&descAlignY=60&descSize=18" width="100%" alt="Surya Pillutla" />
+<img src="https://capsule-render.vercel.app/api?type=rounded&height=150&color=0:060607,100:2a2105&section=header&text=Surya%20Pillutla&fontColor=f2c230&fontSize=52&fontAlignY=40&desc=Full-stack%20engineer%20%C2%B7%20mobile%20%C2%B7%20web%20%C2%B7%20cloud&descAlignY=70&descSize=17" width="100%" alt="Surya Pillutla" />
 
-### I build mobile, web & cloud systems that hold up *in production.*
+<p><b>I build mobile, web &amp; cloud systems that hold up <i>in production.</i></b></p>
 
 <a href="https://surya-pillutla.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-f2c230?style=for-the-badge&logo=vercel&logoColor=060607" alt="Portfolio"></a>
 <a href="https://www.linkedin.com/in/surya-pillutla-b751b024a/"><img src="https://img.shields.io/badge/LinkedIn-060607?style=for-the-badge&logo=linkedin&logoColor=f2c230" alt="LinkedIn"></a>
@@ -179,17 +179,17 @@ Course materials, announcements and student dashboards for my college, built mob
 ## 📊 On GitHub
 
 <div align="center">
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=IamSurya007&show_icons=true&hide_border=true&bg_color=060607&title_color=f2c230&icon_color=f2c230&text_color=ececee" alt="GitHub stats" />
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=IamSurya007&layout=compact&hide_border=true&bg_color=060607&title_color=f2c230&text_color=ececee" alt="Top languages" />
-<br>
-<img width="90%" src="https://github-readme-activity-graph.vercel.app/graph?username=IamSurya007&bg_color=060607&color=8a8c93&line=f2c230&point=ececee&area=true&area_color=f2c230&hide_border=true" alt="Contribution graph" />
+<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=IamSurya007&theme=github_dark" alt="Repos per language" />
+<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=IamSurya007&theme=github_dark" alt="Most committed languages" />
+<br><br>
+<img width="90%" src="https://ghchart.rshah.org/f2c230/IamSurya007" alt="Contribution chart" />
 </div>
 
 <br>
 
 <div align="center">
 
-**🎓 B.Tech CSE, VVIT (2020–24)** &nbsp;·&nbsp; **🏆 1st Prize, TECHMARATHON 24-hr national hackathon**
+**🎓 B.Tech CSE, VVIT (2020–24)**
 
 *Open to full-stack, mobile and backend roles. If you're building something that has to work in production, [let's talk](mailto:suryapillutla007@gmail.com).*
 

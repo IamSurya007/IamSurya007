@@ -1,198 +1,83 @@
-<!-- Palette borrowed from the portfolio: ink #060607 · gold #f2c230 -->
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rounded&height=150&color=0:060607,100:2a2105&section=header&text=Surya%20Pillutla&fontColor=f2c230&fontSize=52&fontAlignY=40&desc=Full-stack%20engineer%20%C2%B7%20mobile%20%C2%B7%20web%20%C2%B7%20cloud&descAlignY=70&descSize=17" width="100%" alt="Surya Pillutla" />
+# Surya Pillutla
 
-<p><b>I build mobile, web &amp; cloud systems that hold up <i>in production.</i></b></p>
+**Full-Stack Engineer** · Mobile, Web & Cloud
 
-<a href="https://surya-pillutla.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-f2c230?style=for-the-badge&logo=vercel&logoColor=060607" alt="Portfolio"></a>
-<a href="https://www.linkedin.com/in/surya-pillutla-b751b024a/"><img src="https://img.shields.io/badge/LinkedIn-060607?style=for-the-badge&logo=linkedin&logoColor=f2c230" alt="LinkedIn"></a>
-<a href="https://gitlab.com/IamSurya007"><img src="https://img.shields.io/badge/GitLab-060607?style=for-the-badge&logo=gitlab&logoColor=f2c230" alt="GitLab"></a>
-<a href="mailto:suryapillutla007@gmail.com"><img src="https://img.shields.io/badge/Say_hello-060607?style=for-the-badge&logo=gmail&logoColor=f2c230" alt="Email"></a>
+I build production systems with Flutter, Angular, Next.js, Node.js and AWS serverless.
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-0a0a0b?style=flat-square&logo=vercel&logoColor=white)](https://surya-pillutla.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/surya-pillutla-b751b024a/)
+[![GitLab](https://img.shields.io/badge/GitLab-FC6D26?style=flat-square&logo=gitlab&logoColor=white)](https://gitlab.com/IamSurya007)
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:suryapillutla007@gmail.com)
 
 </div>
 
-<br>
+---
 
-<table align="center">
-<tr>
-<td align="center" width="180"><h2>60%</h2><sub>faster reports on an<br>AWS serverless pipeline</sub></td>
-<td align="center" width="180"><h2>20 → 80</h2><sub>Lighthouse score after<br>the EventReply revamp</sub></td>
-<td align="center" width="180"><h2>10K+</h2><sub>users at 99%<br>crash-free sessions</sub></td>
-<td align="center" width="180"><h2>~$200</h2><sub>a month saved moving<br>SageMaker to Lambda</sub></td>
-</tr>
-</table>
+### About me
 
-<br>
+I'm a full-stack engineer based in Chennai, India, with 2+ years of experience shipping web, mobile and cloud products that real users depend on. I've worked across the whole stack, from Flutter apps talking to Bluetooth devices to serverless backends on AWS. I enjoy real-time systems, offline-first apps and making slow things fast.
 
-## `$ whoami`
+- **60%** faster report generation on an AWS serverless pipeline
+- **20 → 80** Lighthouse score after leading a web revamp
+- **10K+** users served at 99% crash-free sessions
+- **~$200/month** saved in cloud costs
 
-```ts
-const surya = {
-  role:        "Software Engineer @ NeuroStellar · Freelance @ Feminaura",
-  base:        "Chennai, India",
-  shipsWith:   ["Flutter", "Angular", "Next.js", "Node.js", "AWS Serverless"],
-  obsessedBy:  ["real-time systems", "offline-first apps", "Core Web Vitals"],
-  latelyInto:  ["RAG & LLM assistants", "Rust over FFI", "cutting cloud bills"],
-  beliefs:     "If it only works on my machine, it doesn't work.",
-};
-```
+### Experience
 
-<br>
+**Software Engineer** · NeuroStellar · *Jan 2026 – Present*
+- Built the serverless backend (Lambda, API Gateway, DynamoDB, SQS, Cognito) for a live EEG chess-tournament platform, run at an 18-player event
+- Designed the real-time WebSocket layer that controls every player's phone and streams live updates to the organiser's dashboard
+- Reworked the Flutter app's Bluetooth layer: ~40% faster connections, ~30% fewer crashes
+- Built an LLM coaching assistant backed by 187 automated tests
 
-## 🛠️ Toolkit
+**Freelance Full-Stack Developer** · Feminaura · *May 2026 – Present*
+- Built a wellbeing startup's Flutter app from scratch, including a Bluetooth wearable integration
+- Developed the company website from the designer's Figma files with Next.js and GSAP, live at [feminauraplus.com](https://www.feminauraplus.com/)
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,dart,py,java,rust&theme=dark" alt="Languages" /><br>
-  <img src="https://skillicons.dev/icons?i=flutter,angular,react,nextjs,tailwind,ionic&theme=dark" alt="Frontend and mobile" /><br>
-  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,spring,graphql,prisma&theme=dark" alt="Backend" /><br>
-  <img src="https://skillicons.dev/icons?i=aws,gcp,docker,nginx,firebase,githubactions,gitlab&theme=dark" alt="Cloud and DevOps" /><br>
-  <img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,mysql,jest,figma&theme=dark" alt="Data and testing" />
+**Software Developer** · 7 Dots Smart Solutions · *Jun 2024 – Nov 2025*
+- Led the EventReply revamp: Lighthouse ~20 → 80 and 2.5× faster page loads
+- Built Angular/Ionic apps for 10K+ users, including real-time chat over WebSockets
+- Automated Android and iOS builds with GitLab CI/CD, cutting deployment time ~40%
+
+### Tech stack
+
+<p>
+  <img src="https://skillicons.dev/icons?i=ts,js,dart,py,java,rust" alt="Languages" />
+  <br>
+  <img src="https://skillicons.dev/icons?i=angular,react,nextjs,flutter,tailwind,figma" alt="Frontend and mobile" />
+  <br>
+  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,spring,graphql,prisma" alt="Backend" />
+  <br>
+  <img src="https://skillicons.dev/icons?i=aws,gcp,docker,nginx,gitlab,githubactions&perline=6" alt="Cloud and DevOps" />
+  <br>
+  <img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,mysql,firebase,jest" alt="Data and testing" />
 </p>
 
-<p align="center"><sub>also: DynamoDB · SQS · EventBridge · Cognito · KMS · Oracle Cloud · Qdrant · Pinecone · Gemini · Groq · BLE · Isar · RxJS · Sentry</sub></p>
+<sub>Also: Ionic · WebSockets · DynamoDB · SQS · Oracle Cloud · RAG (Qdrant, Pinecone) · Sentry</sub>
 
-<br>
+### Featured projects
 
-## 🧭 The journey so far
+| Project | What it does | Built with |
+|---|---|---|
+| **Fiscora** · [Live](https://fiscora-app.vercel.app/) · [Code](https://github.com/IamSurya007/spendly) | Personal finance app for expenses, budgets and loans, with SMS-based expense capture and an AI assistant that answers questions about your spending | Flutter, Next.js, NestJS, PostgreSQL, Qdrant |
+| **EchoWave** · [Live](https://echowave-8by4.onrender.com/) · [Code](https://github.com/IamSurya007/EchoWave) | Social platform with posts, likes, live chat and real-time notifications | React, Node.js, MongoDB, Socket.io, AWS S3 |
+| **StorySphere** · [Live](https://story-sphere-five.vercel.app/) · [Code](https://github.com/IamSurya007/story-sphere) | Storytelling platform with sign-in, writer dashboards, an MDX editor and SEO-friendly story pages | Next.js, Prisma, PostgreSQL, NextAuth |
+| **EventReply** · [Live](https://eventreply.com/) | Event invitations and guest management for 10K+ users, with QR check-in and WhatsApp automation | Angular, Ionic, Spring Boot |
 
-> **Software Engineer · NeuroStellar** &nbsp;·&nbsp; *Jan 2026 – now · Chennai*
->
-> ![Live tournament platform](https://img.shields.io/badge/live_tournament_platform-f2c230?style=flat-square) ![60% faster reports](https://img.shields.io/badge/60%25_faster_reports-f2c230?style=flat-square) ![40% faster BLE](https://img.shields.io/badge/40%25_faster_BLE-f2c230?style=flat-square) ![~$200/mo saved](https://img.shields.io/badge/~%24200%2Fmo_saved-f2c230?style=flat-square)
->
-> Built the serverless backbone of **Orbit**, a platform that records EEG headband data during live chess rounds and turns it into a leaderboard. 22 Lambdas, a WebSocket layer that drives every phone in the room, and a real 18-player event where I fixed connection issues on the spot. Also: a Flutter BLE rework, KMS envelope encryption, and an LLM coach backed by 187 tests.
+### Currently
 
-<details>
-<summary><b>More from NeuroStellar</b></summary>
-<br>
+- Learning Rust and using it inside mobile apps
+- Building AI assistants with retrieval (RAG) on real user data
+- Finding ways to make cloud systems cheaper and more reliable
 
-- Signed, de-duplicated webhooks with CircleChess, load-tested with 24 phones and zero Lambda errors
-- S3 → SQS → Lambda report pipeline with CloudWatch/SNS alerting
-- Offline-first Flutter overhaul: Isar sync queue, health-data sync, consent flow, store releases via GitHub Actions
-- On-device scoring engine moved to a Rust core over FFI
-- Cost work: Lambda right-sizing, a surprise CloudTrail bill traced and fixed, SageMaker replaced by a Dockerized Lambda
+### Education
 
-</details>
-
-> **Freelance Full-Stack Developer · Feminaura** &nbsp;·&nbsp; *May 2026 – now · Remote*
->
-> Took a menstrual-wellbeing startup from Figma to production: a **Flutter app** with a cycle calendar, readiness score and a Bluetooth wearable, plus the **Next.js + GSAP website** live at [feminauraplus.com](https://www.feminauraplus.com/).
-
-> **Software Developer · 7 Dots Smart Solutions** &nbsp;·&nbsp; *Jun 2024 – Nov 2025 · Hyderabad*
->
-> Started as an intern, then led the **EventReply** revamp (Lighthouse 20 → 80, 2.5× faster loads). Built Ionic/Angular apps for 10K+ users including WebSocket chat on AWS Lambda, automated mobile builds with GitLab CI/CD, and wired up Sentry and Jest.
-
-> **MERN / NLP Intern · Solomons Internationals** &nbsp;·&nbsp; *Apr – Jun 2024*
->
-> Shipped a Flask NLP backend into a MERN learning platform, end to end.
-
-<br>
-
-## 🚀 Selected work
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 💸 Fiscora
-**Personal finance OS**
-
-Expenses, budgets, loans and investments in one place. It runs as an offline-first Flutter app and a Next.js dashboard. SMS-based expense capture and a self-hosted RAG assistant run on OCI.
-
-`Flutter` `Next.js` `NestJS` `PostgreSQL` `Qdrant`
-
-[**Live ↗**](https://fiscora-app.vercel.app/) · [**Code**](https://github.com/IamSurya007/spendly)
-
-</td>
-<td width="50%" valign="top">
-
-### 🌸 Feminaura
-**Wellbeing app + company site**
-
-A freelance build from scratch: a cycle-tracking Flutter app with BLE wearable sessions, and a scroll-animated marketing site with an MDX blog.
-
-`Flutter` `Firebase` `Next.js` `GSAP` `Playwright`
-
-[**Live ↗**](https://www.feminauraplus.com/)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🎟️ EventReply
-**Invitations & guest management**
-
-A production platform for 10K+ users with QR check-in, WhatsApp automation, credits and referrals. I led its performance revamp.
-
-`Angular` `Ionic` `Spring Boot` `Sentry` `Jest`
-
-[**Live ↗**](https://eventreply.com/)
-
-</td>
-<td width="50%" valign="top">
-
-### 🌊 EchoWave
-**Real-time social platform**
-
-Posts, likes, comments and live notifications over Socket.io, with direct-to-S3 uploads using presigned URLs.
-
-`React` `Node.js` `MongoDB` `Socket.io` `AWS S3`
-
-[**Live ↗**](https://echowave-8by4.onrender.com/) · [**Code**](https://github.com/IamSurya007/EchoWave)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 📖 StorySphere
-**SaaS storytelling platform**
-
-Next.js 15 with auth, dashboards, an MDX story editor, S3 uploads and SEO-ready public pages.
-
-`Next.js` `Prisma` `PostgreSQL` `NextAuth`
-
-[**Live ↗**](https://story-sphere-five.vercel.app/) · [**Code**](https://github.com/IamSurya007/story-sphere)
-
-</td>
-<td width="50%" valign="top">
-
-### 🎓 VVIT LearnSpace
-**Student learning portal**
-
-Course materials, announcements and student dashboards for my college, built mobile-first.
-
-`React` `Express` `MongoDB` `shadcn/ui`
-
-[**Live ↗**](https://vvit-learnspace.vercel.app/) · [**Code**](https://github.com/TechXcel/VVIT-LearnSpace)
-
-</td>
-</tr>
-</table>
-
-<p align="center"><a href="https://surya-pillutla.vercel.app/projects">See everything on the portfolio →</a></p>
-
-<br>
-
-## 📊 On GitHub
-
-<div align="center">
-<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=IamSurya007&theme=github_dark" alt="Repos per language" />
-<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=IamSurya007&theme=github_dark" alt="Most committed languages" />
-<br><br>
-<img width="90%" src="https://ghchart.rshah.org/f2c230/IamSurya007" alt="Contribution chart" />
-</div>
-
-<br>
+**B.Tech, Computer Science and Engineering** · VVIT, Guntur · *2020 – 2024*
 
 <div align="center">
 
-**🎓 B.Tech CSE, VVIT (2020–24)**
-
-*Open to full-stack, mobile and backend roles. If you're building something that has to work in production, [let's talk](mailto:suryapillutla007@gmail.com).*
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:2a2105,100:060607&section=footer" width="100%" alt="" />
+<sub>More work on my <a href="https://surya-pillutla.vercel.app/projects">portfolio</a></sub>
 
 </div>
